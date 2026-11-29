@@ -4,13 +4,13 @@
 }
 
 :root {
-    --bg-color: #0e1210;
-    --text-color: #c2ccc5;
-    --accent-color: #638b72;
-    --accent-hover: #a7c4ad;
+    --bg-color: #0d120f;
+    --text-color: #c4d1c8;
+    --accent-color: #6fa17c;
+    --accent-hover: #b4d9b5;
     --card-bg: #070a08;
-    --card-border: #4a6b57;
-    --muted-text: #7b8c81;
+    --card-border: #4f785a;
+    --muted-text: #7e9485;
 }
 
 body {
@@ -50,7 +50,7 @@ body {
 
 .main-title, .page-title {
     font-size: 2.5em;
-    color: #e6ede8;
+    color: #e8f0ea;
     margin-bottom: 20px;
 }
 
