@@ -1,6 +1,7 @@
 @font-face {
     font-family: 'minecraft';
-    src: url('font.ttf') format('truetype');
+    src: url('/font.ttf') format('truetype');
+    font-display: swap;
 }
 
 :root {
@@ -14,7 +15,7 @@
 }
 
 html, body {
-    cursor: url('cursor.cur'), auto;
+    cursor: url('/cursor.cur'), auto;
 }
 
 body {
@@ -37,6 +38,7 @@ body {
 
 .nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-end;
     gap: 16px;
     margin-bottom: 30px;
@@ -48,18 +50,19 @@ body {
     transition: color 0.2s ease;
 }
 
-.nav a:hover, a:hover {
+.nav a:hover, a:hover, .nav a[aria-current="page"] {
     color: var(--accent-hover);
 }
 
 a:hover,
 button:hover {
-    cursor: url('cursor.cur'), pointer;
+    cursor: url('/cursor.cur'), pointer;
 }
 
 .main-title, .page-title {
     font-size: 2.5em;
     color: #e8f0ea;
+    margin-top: 0;
     margin-bottom: 20px;
 }
 
@@ -74,8 +77,19 @@ button:hover {
 
 .card h2 {
     color: var(--accent-color);
-    margin-top: 0;
+    margin-top: 24px;
+    margin-bottom: 8px;
     font-size: 1.4em;
+}
+
+.card h2:first-child {
+    margin-top: 0;
+}
+
+.roles-heading {
+    font-size: 1.15em;
+    color: #e8f0ea;
+    margin: 16px 0;
 }
 
 .info-list {
@@ -97,6 +111,7 @@ button:hover {
     font-size: 0.9em;
     color: var(--muted-text);
     margin-top: 20px;
+    margin-bottom: 0;
 }
 
 .buttons {
@@ -153,10 +168,10 @@ button:hover {
 .sliding-words {
     display: inline-flex;
     flex-direction: column;
-    height: 1.3em;
-    line-height: 1.3em;
+    height: 1.2em;
+    line-height: 1.2em;
     overflow: hidden;
-    vertical-align: bottom;
+    vertical-align: top;
     color: var(--accent-color);
     transition: color 0.2s ease;
 }
@@ -167,6 +182,7 @@ button:hover {
 
 .sliding-words span {
     display: block;
+    height: 1.2em;
     animation: slideUp 6s cubic-bezier(0.25, 1, 0.5, 1) infinite;
 }
 
@@ -182,5 +198,21 @@ button:hover {
     }
     100% {
         transform: translateY(-300%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sliding-words {
+        height: auto;
+        overflow: visible;
+    }
+
+    .sliding-words span {
+        height: auto;
+        animation: none;
+    }
+
+    .sliding-words span:last-child {
+        display: none;
     }
 }
