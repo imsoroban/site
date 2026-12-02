@@ -13,6 +13,10 @@
     --muted-text: #7e9485;
 }
 
+html, body {
+    cursor: url('cursor.cur'), auto;
+}
+
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -46,6 +50,11 @@ body {
 
 .nav a:hover, a:hover {
     color: var(--accent-hover);
+}
+
+a:hover,
+button:hover {
+    cursor: url('cursor.cur'), pointer;
 }
 
 .main-title, .page-title {
@@ -141,11 +150,37 @@ body {
     color: var(--text-color);
 }
 
-html, body {
-  cursor: url('cursor.cur'), auto;
+.sliding-words {
+    display: inline-flex;
+    flex-direction: column;
+    height: 1.3em;
+    line-height: 1.3em;
+    overflow: hidden;
+    vertical-align: bottom;
+    color: var(--accent-color);
+    transition: color 0.2s ease;
 }
 
-a:hover,
-button:hover {
-  cursor: url('cursor.cur'), pointer;
+.sliding-words:hover {
+    color: var(--accent-hover);
+}
+
+.sliding-words span {
+    display: block;
+    animation: slideUp 6s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+}
+
+@keyframes slideUp {
+    0%, 25% {
+        transform: translateY(0%);
+    }
+    33%, 58% {
+        transform: translateY(-100%);
+    }
+    66%, 91% {
+        transform: translateY(-200%);
+    }
+    100% {
+        transform: translateY(-300%);
+    }
 }
