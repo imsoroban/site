@@ -140,3 +140,12 @@ body {
     font-size: 0.95em;
     color: var(--text-color);
 }
+
+html, body {
+  cursor: url('cursor.cur'), auto;
+}
+
+a:hover,
+button:hover {
+  cursor: url('cursor.cur'), pointer;
+}
