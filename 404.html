@@ -1,130 +1,40 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 - Page Not Found</title>
-  <style>
-    :root {
-      --bg-color: #f8fafc;
-      --card-bg: #ffffff;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
-      --border: #e2e8f0;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg-color: #0f172a;
-        --card-bg: #1e293b;
-        --text-main: #f8fafc;
-        --text-muted: #94a3b8;
-        --accent: #3b82f6;
-        --accent-hover: #60a5fa;
-        --border: #334155;
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-color);
-      color: var(--text-main);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      padding: 1.5rem;
-      line-height: 1.5;
-    }
-
-    .container {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 1rem;
-      padding: 3rem 2rem;
-      max-width: 480px;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
-    }
-
-    .error-code {
-      font-size: clamp(4.5rem, 15vw, 6.5rem);
-      font-weight: 800;
-      line-height: 1;
-      letter-spacing: -0.05em;
-      color: var(--accent);
-      margin-bottom: 1rem;
-    }
-
-    h1 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      margin-bottom: 0.75rem;
-    }
-
-    p {
-      color: var(--text-muted);
-      font-size: 1rem;
-      margin-bottom: 2rem;
-    }
-
-    .actions {
-      display: flex;
-      gap: 0.75rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 0.75rem 1.5rem;
-      border-radius: 0.5rem;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: background-color 0.2s, border-color 0.2s;
-      cursor: pointer;
-    }
-
-    .btn-primary {
-      background-color: var(--accent);
-      color: #ffffff;
-      border: 1px solid transparent;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent-hover);
-    }
-
-    .btn-secondary {
-      background-color: transparent;
-      color: var(--text-main);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--text-muted);
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kaylyn's site</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <main class="container">
-    <div class="error-code">404</div>
-    <h1>Page not found</h1>
-    <p>Sorry, we couldn’t find the page you’re looking for. It may have been moved, deleted, or the URL might have a typo.</p>
-    <div class="actions">
-      <a href="/" class="btn btn-primary">Go to Homepage</a>
-      <button onclick="history.back()" class="btn btn-secondary">Go Back</button>
+
+    <div id="wrap">
+        <nav class="nav">
+            <a href="index.html">home</a>
+            <a href="aboutme.html">about me</a>
+            <a href="blog.html">blog</a>
+            <a href="projects.html">projects</a>
+            <a href="museum.html">museum</a>
+        </nav>
+
+        <h1 class="main-title">UNDER CONSTRUCTION</h1>
+
+        <div class="card">
+            <h2>welcome!</h2>
+            <p>this page is currently under construction and not available</p>
+
+            <ul class="info-list">
+                <li><span>-</span> please come visit this page later</li>
+            </ul>
+
+            <p class="outro">make sure to view some of my finished projects!</p>
+        </div>
+
+        <div class="buttons">
+            <a href="https://github.com/imsoroban" target="_blank">GitHub</a>
+            <a href="#">Discord</a>
+        </div>
     </div>
-  </main>
+
 </body>
 </html>
