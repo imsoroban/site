@@ -1,4 +1,4 @@
-# Personal site
+# Personal Site
 
 The second version of my personal site.
 
