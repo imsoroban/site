@@ -329,6 +329,7 @@ button:hover {
 
 .footer {
 color: #c4d1c8;
-    font-size: 15px;
-    text-align: center;
+font-size: 15px;
+text-align: center;
+margin-top: 0;
 }
