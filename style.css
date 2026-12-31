@@ -6,12 +6,12 @@
 
 :root {
     --bg-color: #0d120f;
-    --text-color: #c4d1c8;
-    --accent-color: #6fa17c;
-    --accent-hover: #b4d9b5;
+    --text-color: #b7a4d6;
+    --accent-color: #8d6fa1;
+    --accent-hover: #bba5df;
     --card-bg: #070a08;
-    --card-border: #4f785a;
-    --muted-text: #7e9485;
+    --card-border: #60419b;
+    --muted-text: #6853a1;
 }
 
 html, body {
