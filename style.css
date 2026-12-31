@@ -5,13 +5,13 @@
 }
 
 :root {
-    --bg-color: #352e44;
-    --text-color: #b7a4d6;
-    --accent-color: #8d6fa1;
-    --accent-hover: #bba5df;
-    --card-bg: #070a08;
-    --card-border: #60419b;
-    --muted-text: #6853a1;
+    --bg-color: #16131c;
+    --text-color: #e6e0f0;
+    --accent-color: #9e77ed;
+    --accent-hover: #c4b5fd;
+    --card-bg: #201c28;
+    --card-border: #383047;
+    --muted-text: #9a90aa;
 }
 
 html, body {
